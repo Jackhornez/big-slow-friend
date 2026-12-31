@@ -1,11 +1,12 @@
 {
- "build": 73,
- "name": "Version 73",
+ "build": 74,
+ "name": "Version 74",
  "news": [
-  "Get stronger than you need. Ore now makes your weapon, coat and pick better step by step. Look under Upgrades, Gear.",
-  "Or go in early. A boss you beat without much strengthening drops twice as much.",
-  "Berries come from your basket. Five come along by themselves when you hop down. Press I to change that."
+  "Climb Humbo from anywhere beside him. Stand under him and hold jump. No more walking around to his tail.",
+  "Flying home right beside him no longer costs a flight.",
+  "The scrollbars in the menus are made of wood now.",
+  "The game looks for updates only when it starts."
  ],
  "url": "https://raw.githubusercontent.com/Jackhornez/big-slow-friend/main/game.bsf",
- "sha256": "79085b7533c8d9caee15e0c751ae3cf99480f33f33f784d4df3336a2d951a6c7"
+ "sha256": "5feaa14a7198338dcb3017c3d6af94d8c8f8863bb72f86c129372e855df6b3b2"
 }
