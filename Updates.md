@@ -1,5 +1,18 @@
 # What is new in Big Slow Friend
 
+## Less walking, fairer fights
+Version 75
+
+- **Back to where you fell.** One button brings you back after a monster was too strong. No more walking the whole way again.
+- **Ore first.** When your basket is full of stone, a stone makes room for something better.
+- **Old places are worth the dig.** The chest, the furnace, the mushrooms and the stars ask a little more of you.
+- Fixed: floating down from the front of Humbo no longer pulls you back up.
+- Supper now counts the berries in your basket too.
+- When you have no flights left, the game tells you what does work.
+- Mosshorn defends itself while the moss heals it, and a shellback answers when you hit its shell.
+- Being thrown off the Hillmaw now hurts.
+- No more building tips in the middle of the last fight.
+
 ## Up his side
 Version 74
 
