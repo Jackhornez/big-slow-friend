@@ -1,5 +1,34 @@
 # What is new in Big Slow Friend
 
+## He needs your help
+Version 76
+
+- **A new beginning.** You find Humbo hurt, on a road where nobody else is around. New journeys start on that day. Your own journey simply goes on.
+- **Friends in other houses.** One of you hosts and sends an invite, the others paste it and hop on. No account needed. This asks for the new app once: download it again, your journey stays.
+- **A new story and a real ending.** Rewritten from beginning to end, in plain words. You look after Humbo, and you can see him get better.
+- **After the ending the land is yours.** Build long houses, mines and fields, give new neighbours work, and add machines if you like.
+- **More paths.** The caretaker is now the healer, the gatherer is new, and two more open after the ending. A change of path starts the next morning.
+- **Messages you can read and close.** Bigger letters with dark edges, and a cross to put a message away. Backspace does it too.
+- **You choose who comes in.** Everything is encrypted, nobody gets in without your invite, and you say yes or no to everyone who knocks.
+- **Your journey is kept safe.** Before friends come aboard, the game keeps a copy. If a visit goes wrong, one button brings it back.
+- **Ladders cost less wood.** One wood is six steps. When you mine up block by block, the steps that do not fit yet are kept for the next block.
+- **End the day when you like.** As long as everybody is on the back and nothing is fighting, there is a button for it at the top, also with too few berries for supper.
+- **No more hitting through walls.** Hammers, blades and everything else need a clear way to a boss. No hiding behind the hardest rock.
+- **Pack before you go.** A camp and everything you build now come out of your basket, not from home. Choose in Storage what to take along. Only ladders still use wood from home.
+- **Read every message.** New messages no longer push old ones away. They wait on a small pile, oldest first, with arrows to page through them.
+- A boss can no longer hurt you through a wall, just as you cannot hurt it.
+- High up you keep seeing the land, without the white haze.
+- Fixed: your quest and the buttons no longer change for a moment when you jump on his back.
+- Pack for a camp with one tap in Storage.
+- A few beaten monsters come back after a while, so that caves do not stay empty.
+- The pause menu shows how the days feel, and has a button for your basket and storage.
+- With a controller you can now end the day and open the storage from his back.
+- Tips and lessons each have their own switch in Options, and tips leave more quiet between them.
+- Change how the days feel in Options, and it counts right away. Gentle now says clearly that it has no monsters.
+- Finish an activity, and the message about your prize shows right there instead of much later.
+- The game now checks everything that comes from other players, also on the same wifi.
+- On a phone, the button to end the day no longer covers your quest.
+
 ## Less walking, fairer fights
 Version 75
 

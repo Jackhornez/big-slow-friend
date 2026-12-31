@@ -1,15 +1,15 @@
 {
- "build": 75,
- "name": "Version 75",
+ "build": 76,
+ "name": "Version 76",
  "news": [
-  "Back to where you fell. One button brings you back after a monster was too strong. No more walking the whole way again.",
-  "Ore first. When your basket is full of stone, a stone makes room for something better.",
-  "Old places are worth the dig. The chest, the furnace, the mushrooms and the stars ask a little more of you.",
-  "Fixed: floating down from the front of Humbo no longer pulls you back up.",
-  "Supper now counts the berries in your basket too.",
-  "When you have no flights left, the game tells you what does work.",
-  "And 3 more. You can read them all under What is new."
+  "A new beginning. You find Humbo hurt, on a road where nobody else is around. New journeys start on that day. Your own journey simply goes on.",
+  "Friends in other houses. One of you hosts and sends an invite, the others paste it and hop on. No account needed. This asks for the new app once: download it again, your journey stays.",
+  "A new story and a real ending. Rewritten from beginning to end, in plain words. You look after Humbo, and you can see him get better.",
+  "After the ending the land is yours. Build long houses, mines and fields, give new neighbours work, and add machines if you like.",
+  "More paths. The caretaker is now the healer, the gatherer is new, and two more open after the ending. A change of path starts the next morning.",
+  "Messages you can read and close. Bigger letters with dark edges, and a cross to put a message away. Backspace does it too.",
+  "And 19 more. You can read them all under What is new."
  ],
  "url": "https://raw.githubusercontent.com/Jackhornez/big-slow-friend/main/game.bsf",
- "sha256": "5ff75d728d9e0320cc587014ce764ed011e67edb2719397cdf7c0a093db998eb"
+ "sha256": "99169149eb1943601fce88bcdc24c4cf8a4c77dc78338ccc2c665976f27138f2"
 }

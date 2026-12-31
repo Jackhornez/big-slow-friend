@@ -2,7 +2,7 @@
 
 **Your home has four legs.**
 
-Humbo is the last giant who still walks, and your village is on his back. Explore and dig by day, get home before dark, and keep his fire burning. Far away, by the sea, something hums back at him.
+You were looking for a place to live, and you slept against a hill. In the morning the hill tried to get up. It is a giant, and he is hurt. So you stay, build a roof over the wound on his back, and look after him. That is how your village begins.
 
 ![The village on a giant's back](pictures/village.jpg)
 
@@ -16,10 +16,10 @@ The game tells you when there is a new version. Your saves always stay.
 
 ## What you do
 
-- Build a village on the back of a giant and find friends to live there
+- Look after a hurt giant, and build a village on his back with the friends you meet
 - Travel through seven lands, each with caves that go deeper and deeper
 - Fight 27 bosses: go in early and rely on skill, or mine until you are far too strong
-- Play alone, with two on one screen, or with friends on the same wifi
+- Play alone, with two on one screen, with friends on the same wifi, or with friends in other houses: one player hosts and sends an invite
 
 ![At home by the sea](pictures/home.jpg)
 ![The Tulip Marsh](pictures/land.jpg)
