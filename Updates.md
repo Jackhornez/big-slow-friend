@@ -1,5 +1,15 @@
 # What is new in Big Slow Friend
 
+## Smoother together
+Version 78
+
+- **No more getting stuck on the first day.** You could dig yourself into a hole with no way out. Are you in one now? You climb out by yourself.
+- **Smoother with friends.** Friends and monsters move at the pace they were really moving, also when the connection is uneven. Everybody needs this version.
+- **Look away without stopping the game.** When you play together and look at another window, the journey goes on for your friends. Nothing can hurt you meanwhile.
+- **Fewer hitches.** New lands appear faster, and the far hills are sharper on a big screen.
+- The opening film adapts itself to slower computers.
+- Better wording in many places.
+
 ## Across the sea
 Version 77
 

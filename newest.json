@@ -1,15 +1,14 @@
 {
- "build": 77,
- "name": "Version 77",
+ "build": 78,
+ "name": "Version 78",
  "news": [
-  "Two new lands. After the ending you can go on to the High Mountains, and to the Far Coast on the other side of the sea. Each has its own trees, a new material, a rule of its own and a keeper harder than all the others.",
-  "Your village can work. New on the ground: a carpenter, a weaving house, a big kitchen, a farmyard and a water wheel. People and machines work at night, or you do it yourself.",
-  "Build a ship. It takes everything your village makes, and it brings you to the other side.",
-  "Power for your machines. Windmills and water wheels give it, and you can switch every machine on and off.",
-  "The host looks after the storage. Playing together, the host can set how much friends take out every day, and can keep rare things at home.",
-  "No more houses in the water. The village by the Sea stands behind a wall now, and there is more room between the houses.",
-  "And 7 more. You can read them all under What is new."
+  "No more getting stuck on the first day. You could dig yourself into a hole with no way out. Are you in one now? You climb out by yourself.",
+  "Smoother with friends. Friends and monsters move at the pace they were really moving, also when the connection is uneven. Everybody needs this version.",
+  "Look away without stopping the game. When you play together and look at another window, the journey goes on for your friends. Nothing can hurt you meanwhile.",
+  "Fewer hitches. New lands appear faster, and the far hills are sharper on a big screen.",
+  "The opening film adapts itself to slower computers.",
+  "Better wording in many places."
  ],
  "url": "https://raw.githubusercontent.com/Jackhornez/big-slow-friend/main/game.bsf",
- "sha256": "02c343c0a33882df394a4fc977e775676e5aa7cc155c7311dcf77209059d1f6e"
+ "sha256": "74e65199e7a9e2e1a32808adb2e36ca32c3de5584abdfe6dba03683a623eefce"
 }
