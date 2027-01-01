@@ -1,5 +1,22 @@
 # What is new in Big Slow Friend
 
+## Across the sea
+Version 77
+
+- **Two new lands.** After the ending you can go on to the High Mountains, and to the Far Coast on the other side of the sea. Each has its own trees, a new material, a rule of its own and a keeper harder than all the others.
+- **Your village can work.** New on the ground: a carpenter, a weaving house, a big kitchen, a farmyard and a water wheel. People and machines work at night, or you do it yourself.
+- **Build a ship.** It takes everything your village makes, and it brings you to the other side.
+- **Power for your machines.** Windmills and water wheels give it, and you can switch every machine on and off.
+- **The host looks after the storage.** Playing together, the host can set how much friends take out every day, and can keep rare things at home.
+- **No more houses in the water.** The village by the Sea stands behind a wall now, and there is more room between the houses.
+- The village has ten building plots instead of six.
+- Playing together: the Great Hall and the village on the ground cost more with more players, because you gather together. Gear costs the same. The price of a hall does not go up while you save for it.
+- When you walk out of your village, your basket is packed the way you chose, just like when you step off his back.
+- Your giant sometimes brings something home at night. Not always something you asked for.
+- A clear warning next to the invite: only for friends, because it holds your internet address.
+- Titles, boss names, hints and messages no longer cover each other or your hero.
+- The storage bar stays one row on a computer.
+
 ## He needs your help
 Version 76
 

@@ -17,9 +17,11 @@ The game tells you when there is a new version. Your saves always stay.
 ## What you do
 
 - Look after a hurt giant, and build a village on his back with the friends you meet
-- Travel through seven lands, each with caves that go deeper and deeper
-- Fight 27 bosses: go in early and rely on skill, or mine until you are far too strong
+- Travel through nine lands, each with caves that go deeper and deeper
+- Fight 29 bosses: go in early and rely on skill, or mine until you are far too strong
 - Play alone, with two on one screen, with friends on the same wifi, or with friends in other houses: one player hosts and sends an invite
+
+**Keep your invite private.** Only send it to friends, and do not post it online or show it on a stream. It holds your internet address, which shows your internet provider and roughly where you live, but not your name or street. That is usually no big trouble, but not everybody wants it known, and someone could use it to slow down your internet. Shared it by accident? Press **Stop hosting**, and nobody can join with it any more. Someone who already has it still knows the address.
 
 ![At home by the sea](pictures/home.jpg)
 ![The Tulip Marsh](pictures/land.jpg)

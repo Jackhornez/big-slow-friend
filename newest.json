@@ -1,15 +1,15 @@
 {
- "build": 76,
- "name": "Version 76",
+ "build": 77,
+ "name": "Version 77",
  "news": [
-  "A new beginning. You find Humbo hurt, on a road where nobody else is around. New journeys start on that day. Your own journey simply goes on.",
-  "Friends in other houses. One of you hosts and sends an invite, the others paste it and hop on. No account needed. This asks for the new app once: download it again, your journey stays.",
-  "A new story and a real ending. Rewritten from beginning to end, in plain words. You look after Humbo, and you can see him get better.",
-  "After the ending the land is yours. Build long houses, mines and fields, give new neighbours work, and add machines if you like.",
-  "More paths. The caretaker is now the healer, the gatherer is new, and two more open after the ending. A change of path starts the next morning.",
-  "Messages you can read and close. Bigger letters with dark edges, and a cross to put a message away. Backspace does it too.",
-  "And 19 more. You can read them all under What is new."
+  "Two new lands. After the ending you can go on to the High Mountains, and to the Far Coast on the other side of the sea. Each has its own trees, a new material, a rule of its own and a keeper harder than all the others.",
+  "Your village can work. New on the ground: a carpenter, a weaving house, a big kitchen, a farmyard and a water wheel. People and machines work at night, or you do it yourself.",
+  "Build a ship. It takes everything your village makes, and it brings you to the other side.",
+  "Power for your machines. Windmills and water wheels give it, and you can switch every machine on and off.",
+  "The host looks after the storage. Playing together, the host can set how much friends take out every day, and can keep rare things at home.",
+  "No more houses in the water. The village by the Sea stands behind a wall now, and there is more room between the houses.",
+  "And 7 more. You can read them all under What is new."
  ],
  "url": "https://raw.githubusercontent.com/Jackhornez/big-slow-friend/main/game.bsf",
- "sha256": "99169149eb1943601fce88bcdc24c4cf8a4c77dc78338ccc2c665976f27138f2"
+ "sha256": "02c343c0a33882df394a4fc977e775676e5aa7cc155c7311dcf77209059d1f6e"
 }
