@@ -1,5 +1,13 @@
 # What is new in Big Slow Friend
 
+## The way back up
+Version 79
+
+- **End the day from a cave.** No wood left and no wish to climb? Stand still for a moment, and the button to end the day shows up. You lose part of your basket, just like when you are late.
+- **No more shortcut after a lost fight.** The "Back to" buttons are gone. You walk back yourself.
+- Down in a cave during the first lessons? The card says which button gets you back up.
+- On a phone, the button to end the day no longer stays on top of open menus.
+
 ## Smoother together
 Version 78
 

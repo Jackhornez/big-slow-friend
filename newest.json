@@ -1,14 +1,12 @@
 {
- "build": 78,
- "name": "Version 78",
+ "build": 79,
+ "name": "Version 79",
  "news": [
-  "No more getting stuck on the first day. You could dig yourself into a hole with no way out. Are you in one now? You climb out by yourself.",
-  "Smoother with friends. Friends and monsters move at the pace they were really moving, also when the connection is uneven. Everybody needs this version.",
-  "Look away without stopping the game. When you play together and look at another window, the journey goes on for your friends. Nothing can hurt you meanwhile.",
-  "Fewer hitches. New lands appear faster, and the far hills are sharper on a big screen.",
-  "The opening film adapts itself to slower computers.",
-  "Better wording in many places."
+  "End the day from a cave. No wood left and no wish to climb? Stand still for a moment, and the button to end the day shows up. You lose part of your basket, just like when you are late.",
+  "No more shortcut after a lost fight. The \"Back to\" buttons are gone. You walk back yourself.",
+  "Down in a cave during the first lessons? The card says which button gets you back up.",
+  "On a phone, the button to end the day no longer stays on top of open menus."
  ],
  "url": "https://raw.githubusercontent.com/Jackhornez/big-slow-friend/main/game.bsf",
- "sha256": "74e65199e7a9e2e1a32808adb2e36ca32c3de5584abdfe6dba03683a623eefce"
+ "sha256": "69f56abf84414644aaf07d39633ab4e4b84bd4b64bec936a9eaffc545c9cc309"
 }
